@@ -8,6 +8,10 @@ The system allows users to manage daily expenses, generate analytical insights, 
 
 ---
 
+## Dashboard Preview
+
+![Dashboard](assets/ExpenseDashboard.png)
+
 ## Features
 
 - Add expenses
