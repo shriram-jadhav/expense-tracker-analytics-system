@@ -28,6 +28,34 @@ The system allows users to manage daily expenses, generate analytical insights, 
 
 ---
 
+## Piew Chart
+
+![Category Description](assets/pieChart.png)
+
+## Bar Chart
+
+![Category wise Spending](assets/barChart.png)
+
+---
+
+# Project Architecture
+
+```text
+Streamlit Frontend
+        ↓
+Python Backend Logic
+        ↓
+MySQL Database
+        ↓
+Pandas Analytics Engine
+        ↓
+Matplotlib Visualization
+        ↓
+CSV Reporting System
+```
+
+---
+
 ## Tech Stack
 
 - Python
