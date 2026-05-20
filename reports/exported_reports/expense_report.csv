@@ -1,0 +1,6 @@
+id,amount,category,description,expense_date,created_at
+1,650.0,Food,Burger,2026-05-20,2026-05-20 19:07:35
+3,1200.0,Travel,car,2026-05-20,2026-05-20 23:14:44
+4,3000.0,Shopping,Clothes,2026-05-20,2026-05-20 23:15:01
+5,2500.0,Bills,Home Items,2026-05-20,2026-05-20 23:15:25
+6,800.0,Entertainment,Swimming,2026-05-20,2026-05-20 23:16:06
